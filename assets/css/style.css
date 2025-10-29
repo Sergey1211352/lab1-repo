@@ -24,3 +24,10 @@ header a {
   margin-left: 1rem;
   text-decoration: none;
 }
+main {
+  padding: 2rem;
+}
+section {
+  max-width: 800px;
+  margin: 0 auto;
+}
